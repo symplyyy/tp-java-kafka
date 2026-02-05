@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: loans-service
+  cloud:
+    config:
+      uri: http://localhost:8880
+  kafka:
+    bootstrap-servers: localhost:9092
+    producer:
+      key-serializer: org.apache.kafka.common.serialization.StringSerializer
+      value-serializer: org.apache.kafka.common.serialization.StringSerializer
